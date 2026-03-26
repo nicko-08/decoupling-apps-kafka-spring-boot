@@ -129,9 +129,3 @@ Example payload:
 * Add API gateway
 * Convert to full microservices deployment
 
----
-
-## Author
-
-Nicko Rodavia
-Aspiring Backend Engineer | Kafka • Spring Boot • Distributed Systems
