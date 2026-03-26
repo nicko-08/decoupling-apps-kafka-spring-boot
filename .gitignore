@@ -36,3 +36,18 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Spring Boot
+application.yml
+application-*.yml
+
+# Logs
+*.log
+
+# Env files
+.env
+
+# OS / misc
+*.swp
+
+.idea/

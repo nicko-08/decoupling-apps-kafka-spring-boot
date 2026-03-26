@@ -1,0 +1,45 @@
+server:
+  port: ${PRODUCER_PORT:9080}
+
+spring:
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+
+  datasource:
+    url: ${PRODUCER_DB_URL:jdbc:mysql://localhost:3306/prodms?allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true&useSSL=false}
+    username: ${PRODUCER_DB_USERNAME:root}
+    password: ${PRODUCER_DB_PASSWORD:password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL5InnoDBDialect
+    hibernate:
+      naming:
+        implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+      ddl-auto: ${JPA_DDL_AUTO:create}
+
+  servlet:
+    multipart:
+      enabled: true
+      file-size-threshold: 2KB
+      max-file-size: 200MB
+      max-request-size: 215MB
+
+  http:
+    multipart:
+      enabled: true
+      location: ${FILE_UPLOAD_LOCATION:upload}
+
+file:
+  upload:
+    location: ${FILE_UPLOAD_LOCATION:../upload-dir}
+
+logging:
+  level:
+    com:
+      rodavia:
+        pricems: ${LOG_LEVEL:TRACE}
