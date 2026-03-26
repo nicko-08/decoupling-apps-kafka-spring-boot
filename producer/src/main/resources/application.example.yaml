@@ -8,7 +8,7 @@ spring:
   datasource:
     url: ${PRODUCER_DB_URL:jdbc:mysql://localhost:3306/prodms?allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true&useSSL=false}
     username: ${PRODUCER_DB_USERNAME:root}
-    password: ${PRODUCER_DB_PASSWORD:password}
+    password: ${PRODUCER_DB_PASSWORD:your_password}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:

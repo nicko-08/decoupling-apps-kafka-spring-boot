@@ -8,7 +8,7 @@ spring:
   datasource:
     url: ${CONSUMER_DB_URL:jdbc:mysql://localhost:3306/orderdb?allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true&useSSL=false}
     username: ${CONSUMER_DB_USERNAME:root}
-    password: ${CONSUMER_DB_PASSWORD:password}
+    password: ${CONSUMER_DB_PASSWORD:your_password}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -20,7 +20,7 @@ spring:
       naming:
         implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
         physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
-      ddl-auto: ${JPA_DDL_AUTO:update} # safer default than create
+      ddl-auto: ${JPA_DDL_AUTO:update}
 
 logging:
   level:
